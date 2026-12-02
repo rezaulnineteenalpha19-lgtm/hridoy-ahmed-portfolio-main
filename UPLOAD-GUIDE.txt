@@ -1,0 +1,25 @@
+HRIDOY AHMED PORTFOLIO - MEDIA UPLOAD GUIDE
+
+Folders:
+- assets/gallery/       Put personal photos here (jpg, jpeg, png, webp).
+- assets/projects/      Put project screenshots/designs here.
+- assets/videos/        Put MP4 video files here.
+- assets/certificates/  Put certificate PDF files here.
+- assets/cv/            Put your CV PDF here using this exact name: Hridoy-Ahmed-CV.pdf
+
+IMPORTANT:
+This is a static GitHub Pages website. You upload files by adding them to the GitHub repository; visitors cannot upload files to your GitHub account through the website itself.
+
+To show a new photo, open script.js and add an object inside galleryItems, for example:
+{ title: 'My New Photo', category: 'Personal', image: 'assets/gallery/my-photo.jpg' }
+
+To show a project, add an object inside projectItems:
+{ title: 'Poster Design', description: 'A poster designed by me.', image: 'assets/projects/poster.jpg', link: '' }
+
+To show a video, add an object inside videoItems:
+{ title: 'My Reel', description: 'A short edited video.', url: 'assets/videos/my-reel.mp4' }
+
+To show a certificate, add an object inside certificateItems:
+{ title: 'Course Certificate', description: 'Completed course', file: 'assets/certificates/course.pdf' }
+
+After adding files and updating script.js, commit the changes to GitHub. The website will update automatically after GitHub Pages deploys.
