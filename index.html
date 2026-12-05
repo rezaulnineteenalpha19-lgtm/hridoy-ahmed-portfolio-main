@@ -4,8 +4,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Hridoy Ahmed - Personal Portfolio">
+
+<!-- Google Search Console Verification -->
+<meta name="google-site-verification" content="FKFmb5KYoCL5kI4pI9pvXCX3_RUtTvOB1Mpr1z-ThtE" />
+
 <title>Hridoy Ahmed | Personal Portfolio</title>
+<meta name="description" content="Welcome to Hridoy Ahmed's personal portfolio. Learn about his skills, education, interests and contact information.">
+<meta name="author" content="Hridoy Ahmed">
+<meta name="robots" content="index, follow">
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -13,13 +19,15 @@ html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;color:#243047;line-height:1.7}
 a{text-decoration:none;color:inherit}
 .container{width:90%;max-width:1100px;margin:auto}
+
 header{background:#101d35;color:white;position:sticky;top:0;z-index:100}
 nav{min-height:70px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
 .logo{font-size:25px;font-weight:bold}
 .logo span{color:#55b5ff}
 .nav-links{display:flex;gap:22px}
 .nav-links a:hover{color:#55b5ff}
-.menu{display:none;background:none;border:0;color:white;font-size:27px}
+.menu{display:none;background:none;border:0;color:white;font-size:27px;cursor:pointer}
+
 .hero{background:linear-gradient(130deg,#101d35,#174d79);color:white;padding:80px 0}
 .hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:40px;align-items:center}
 .hero h1{font-size:clamp(38px,6vw,60px);line-height:1.2;margin:15px 0}
@@ -31,26 +39,34 @@ nav{min-height:70px;display:flex;justify-content:space-between;align-items:cente
 .btn-blue{background:#1689d5;color:white}
 .btn-outline{border:1px solid white;color:white}
 .profile{width:280px;height:320px;object-fit:cover;border-radius:20px;border:5px solid #ffffff35;display:block;margin:auto}
+
 section{padding:70px 0}
 .section-title{text-align:center;font-size:34px;color:#122746;margin-bottom:12px}
 .section-sub{text-align:center;color:#718096;margin:0 auto 35px}
 .about-text{max-width:850px;margin:auto;text-align:center;color:#5d6b7e;font-size:17px}
 .soft{background:#f3f7fb}
+
 .skill-list{display:flex;justify-content:center;flex-wrap:wrap;gap:13px}
 .skill-list span{padding:11px 19px;border-radius:8px;background:white;border:1px solid #dce6ef;color:#164c77;font-weight:bold}
+
 .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:750px;margin:auto}
 .card{padding:24px;background:white;border:1px solid #e3eaf1;border-radius:12px;box-shadow:0 8px 25px #152c4710}
 .card h3{color:#145b91;margin-bottom:10px}
+
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .gallery img{width:100%;height:300px;object-fit:cover;border-radius:12px;background:#e5edf5;box-shadow:0 5px 18px #0001}
+
 .contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:800px;margin:auto}
 .contact-card{padding:20px;border:1px solid #e1e8ef;border-radius:10px;background:white}
 .contact-card strong{display:block;color:#145b91}
+
 form{max-width:700px;margin:30px auto 0;display:grid;gap:13px}
 input,textarea{width:100%;padding:14px;border:1px solid #ccd8e4;border-radius:7px;font:inherit}
 textarea{min-height:130px}
 button.submit{padding:14px;background:#176eaa;color:white;border:0;border-radius:7px;font-weight:bold;cursor:pointer}
+
 footer{background:#101d35;color:#dce6f1;text-align:center;padding:25px}
+
 @media(max-width:750px){
 .menu{display:block}
 .nav-links{display:none;width:100%;flex-direction:column;padding:15px 0}
@@ -62,7 +78,9 @@ footer{background:#101d35;color:#dce6f1;text-align:center;padding:25px}
 .contact-grid{grid-template-columns:1fr}
 .section-title{font-size:28px}
 }
-@media(max-width:450px){.gallery{grid-template-columns:1fr}}
+@media(max-width:450px){
+.gallery{grid-template-columns:1fr}
+}
 </style>
 </head>
 
@@ -166,11 +184,20 @@ life through my own merit.
 <div class="container">
 <h2 class="section-title">Contact Me</h2>
 <p class="section-sub">Feel free to get in touch with me</p>
+
 <div class="contact-grid">
-<a class="contact-card" href="mailto:ihidoyahmed16@gmail.com">Email<strong>ihidoyahmed16@gmail.com</strong></a>
-<a class="contact-card" href="tel:+8801329454316">Phone<strong>+8801329454316</strong></a>
-<a class="contact-card" href="https://wa.me/8801329454316">WhatsApp<strong>Send a message</strong></a>
-<a class="contact-card" href="https://www.facebook.com/">Facebook<strong>Visit Facebook</strong></a>
+<a class="contact-card" href="mailto:ihidoyahmed16@gmail.com">
+Email<strong>ihidoyahmed16@gmail.com</strong>
+</a>
+<a class="contact-card" href="tel:+8801329454316">
+Phone<strong>+8801329454316</strong>
+</a>
+<a class="contact-card" href="https://wa.me/8801329454316">
+WhatsApp<strong>Send a message</strong>
+</a>
+<a class="contact-card" href="https://www.facebook.com/">
+Facebook<strong>Visit Facebook</strong>
+</a>
 </div>
 
 <form action="https://formspree.io/f/maeorbro" method="POST">
@@ -179,6 +206,7 @@ life through my own merit.
 <textarea name="message" placeholder="Write your message..." required></textarea>
 <button class="submit" type="submit">Send Message</button>
 </form>
+
 </div>
 </section>
 
@@ -191,11 +219,13 @@ life through my own merit.
 function toggleMenu(){
 document.getElementById('navLinks').classList.toggle('show');
 }
+
 document.querySelectorAll('.nav-links a').forEach(function(link){
 link.addEventListener('click',function(){
 document.getElementById('navLinks').classList.remove('show');
 });
 });
+
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 
