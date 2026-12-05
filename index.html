@@ -4,60 +4,56 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Official personal portfolio website of Hridoy Ahmed, a student from Dhaka, Bangladesh.">
-<meta name="robots" content="index, follow">
+<meta name="description" content="Hridoy Ahmed - Personal Portfolio">
 <title>Hridoy Ahmed | Personal Portfolio</title>
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#243047;background:#fff;line-height:1.7}
+body{font-family:Arial,sans-serif;color:#243047;line-height:1.7}
 a{text-decoration:none;color:inherit}
 .container{width:90%;max-width:1100px;margin:auto}
 header{background:#101d35;color:white;position:sticky;top:0;z-index:100}
 nav{min-height:70px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:24px;font-weight:bold;color:#fff}
+.logo{font-size:25px;font-weight:bold}
 .logo span{color:#55b5ff}
-.nav-links{display:flex;gap:22px;align-items:center}
-.nav-links a{font-size:14px;color:#e5edf8}
+.nav-links{display:flex;gap:22px}
 .nav-links a:hover{color:#55b5ff}
 .menu{display:none;background:none;border:0;color:white;font-size:27px}
-.hero{background:linear-gradient(130deg,#101d35,#174d79);color:white;padding:85px 0}
+.hero{background:linear-gradient(130deg,#101d35,#174d79);color:white;padding:80px 0}
 .hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:40px;align-items:center}
-.hero h1{font-size:clamp(38px,6vw,65px);line-height:1.15;margin:12px 0}
+.hero h1{font-size:clamp(38px,6vw,60px);line-height:1.2;margin:15px 0}
 .hero h1 span{color:#55b5ff}
-.hero h2{font-size:23px;color:#b9dcf5}
-.hero p{color:#e0eaf5;margin:18px 0;max-width:620px}
-.tag{color:#70c5ff;font-weight:bold;letter-spacing:3px;font-size:13px}
+.hero h2{color:#b9dcf5}
+.hero p{margin:18px 0}
+.tag{color:#70c5ff;font-weight:bold;letter-spacing:2px}
 .btn{display:inline-block;padding:12px 22px;border-radius:7px;margin:8px 8px 0 0;font-weight:bold}
 .btn-blue{background:#1689d5;color:white}
 .btn-outline{border:1px solid white;color:white}
-.profile{width:280px;height:320px;object-fit:cover;border-radius:20px;border:5px solid #ffffff35;display:block;margin:auto;background:#d9e8f4}
-section{padding:75px 0}
+.profile{width:280px;height:320px;object-fit:cover;border-radius:20px;border:5px solid #ffffff35;display:block;margin:auto}
+section{padding:70px 0}
 .section-title{text-align:center;font-size:34px;color:#122746;margin-bottom:12px}
-.section-sub{text-align:center;color:#718096;margin:0 auto 35px;max-width:700px}
+.section-sub{text-align:center;color:#718096;margin:0 auto 35px}
 .about-text{max-width:850px;margin:auto;text-align:center;color:#5d6b7e;font-size:17px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{padding:24px;background:white;border:1px solid #e3eaf1;border-radius:12px;box-shadow:0 8px 25px #152c4710}
-.card h3{color:#145b91;margin-bottom:10px}
 .soft{background:#f3f7fb}
 .skill-list{display:flex;justify-content:center;flex-wrap:wrap;gap:13px}
 .skill-list span{padding:11px 19px;border-radius:8px;background:white;border:1px solid #dce6ef;color:#164c77;font-weight:bold}
-.edu{max-width:750px;margin:auto;display:grid;gap:18px}
-.edu .card{border-left:5px solid #1689d5}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:750px;margin:auto}
+.card{padding:24px;background:white;border:1px solid #e3eaf1;border-radius:12px;box-shadow:0 8px 25px #152c4710}
+.card h3{color:#145b91;margin-bottom:10px}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.gallery img{width:100%;height:280px;object-fit:cover;border-radius:12px;background:#e5edf5;box-shadow:0 5px 18px #0001}
+.gallery img{width:100%;height:300px;object-fit:cover;border-radius:12px;background:#e5edf5;box-shadow:0 5px 18px #0001}
 .contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:800px;margin:auto}
 .contact-card{padding:20px;border:1px solid #e1e8ef;border-radius:10px;background:white}
 .contact-card strong{display:block;color:#145b91}
 form{max-width:700px;margin:30px auto 0;display:grid;gap:13px}
 input,textarea{width:100%;padding:14px;border:1px solid #ccd8e4;border-radius:7px;font:inherit}
-textarea{min-height:130px;resize:vertical}
+textarea{min-height:130px}
 button.submit{padding:14px;background:#176eaa;color:white;border:0;border-radius:7px;font-weight:bold;cursor:pointer}
 footer{background:#101d35;color:#dce6f1;text-align:center;padding:25px}
 @media(max-width:750px){
 .menu{display:block}
-.nav-links{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:15px 0}
+.nav-links{display:none;width:100%;flex-direction:column;padding:15px 0}
 .nav-links.show{display:flex}
 .hero-grid{grid-template-columns:1fr;text-align:center}
 .profile{width:230px;height:260px}
@@ -66,11 +62,12 @@ footer{background:#101d35;color:#dce6f1;text-align:center;padding:25px}
 .contact-grid{grid-template-columns:1fr}
 .section-title{font-size:28px}
 }
-@media(max-width:450px){.gallery{grid-template-columns:1fr}.gallery img{height:300px}}
+@media(max-width:450px){.gallery{grid-template-columns:1fr}}
 </style>
 </head>
 
 <body>
+
 <header>
 <nav class="container">
 <a href="#home" class="logo">HRIDOY<span>.</span></a>
@@ -97,7 +94,7 @@ footer{background:#101d35;color:#dce6f1;text-align:center;padding:25px}
 <a href="#contact" class="btn btn-outline">Contact Me</a>
 </div>
 <div>
-<img class="profile" src="images/profile.jpg" alt="Hridoy Ahmed">
+<img class="profile" src="profile-photo.jpeg" alt="Hridoy Ahmed">
 </div>
 </div>
 </section>
@@ -138,7 +135,7 @@ life through my own merit.
 <div class="container">
 <h2 class="section-title">Education</h2>
 <p class="section-sub">My academic background</p>
-<div class="edu">
+<div class="cards">
 <div class="card">
 <h3>HSC (Alim) – 2025</h3>
 <p>Saheberhat Fazil Degree Madrasa</p>
@@ -158,12 +155,9 @@ life through my own merit.
 <h2 class="section-title">My Photo Gallery</h2>
 <p class="section-sub">Some moments and memories</p>
 <div class="gallery">
-<img src="images/photo1.jpg" alt="Hridoy photo 1">
-<img src="images/photo2.jpg" alt="Hridoy photo 2">
-<img src="images/photo3.jpg" alt="Hridoy photo 3">
-<img src="images/photo4.jpg" alt="Hridoy photo 4">
-<img src="images/photo5.jpg" alt="Hridoy photo 5">
-<img src="images/photo6.jpg" alt="Hridoy photo 6">
+<img src="jpg%201.jpeg" alt="Hridoy photo 1">
+<img src="jpg%202.jpeg" alt="Hridoy photo 2">
+<img src="profile-photo.jpeg" alt="Hridoy photo 3">
 </div>
 </div>
 </section>
@@ -173,18 +167,10 @@ life through my own merit.
 <h2 class="section-title">Contact Me</h2>
 <p class="section-sub">Feel free to get in touch with me</p>
 <div class="contact-grid">
-<a class="contact-card" href="mailto:ihidoyahmed16@gmail.com">
-Email<strong>ihidoyahmed16@gmail.com</strong>
-</a>
-<a class="contact-card" href="tel:+8801329454316">
-Phone<strong>+8801329454316</strong>
-</a>
-<a class="contact-card" href="https://wa.me/8801329454316">
-WhatsApp<strong>Send a message</strong>
-</a>
-<a class="contact-card" href="https://www.facebook.com/">
-Facebook<strong>Visit Facebook</strong>
-</a>
+<a class="contact-card" href="mailto:ihidoyahmed16@gmail.com">Email<strong>ihidoyahmed16@gmail.com</strong></a>
+<a class="contact-card" href="tel:+8801329454316">Phone<strong>+8801329454316</strong></a>
+<a class="contact-card" href="https://wa.me/8801329454316">WhatsApp<strong>Send a message</strong></a>
+<a class="contact-card" href="https://www.facebook.com/">Facebook<strong>Visit Facebook</strong></a>
 </div>
 
 <form action="https://formspree.io/f/maeorbro" method="POST">
@@ -212,5 +198,6 @@ document.getElementById('navLinks').classList.remove('show');
 });
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
+
 </body>
 </html>
